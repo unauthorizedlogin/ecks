@@ -146,10 +146,10 @@ Features include:
 - Data-driven localization pipeline
 - Battle-tested CSV → PO generator workflow
 - Generator-based translation management
-- Over **14,000 unique localization keys**
+- Over **19,000 unique localization keys**
 - Translation infrastructure configured for **23 languages.**
-- Approximately **322,000 translated strings** (14,000+ keys × 23 languages)
-- At an average of **7 words per string**, the framework currently manages over **2.25 million localized words**
+- Approximately **449,000 translated strings** (19,000+ keys × 23 languages)
+- At an average of **7 words per string**, the framework currently manages over **3.14 million localized words**
 - Localization-ready resources, menus, systems, and templates
 
 For details on the localization architecture, translation workflow, and CSV → PO generator, see the [Localization](./docs/system/engine/localization/localization.md) and [PO Generator](./docs/data/generators/po_generator.md) documentation.
